@@ -6,8 +6,8 @@ thì làm lại các bước ở cuối file, đọc lại nội dung, rồi m�
 
 | Skill | Nguồn | Commit | Giấy phép | Đã sửa |
 | --- | --- | --- | --- | --- |
-| `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/react-best-practices` (v1.0.0) | `063bee94c3f4df8453406c830b0a7df0f2860278` (2026-08-28) | MIT — theo frontmatter của skill | Đổi tên thư mục cho trùng `name`; bỏ `README.md`, `rules/_template.md`, `AGENTS.md` và mục "Full Compiled Document" cuối `SKILL.md` trỏ tới nó; nội dung còn lại nguyên văn |
-| `vercel-composition-patterns` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/composition-patterns` (v1.0.0) | `063bee94c3f4df8453406c830b0a7df0f2860278` (2026-08-28) | MIT — theo frontmatter của skill | Đổi tên thư mục cho trùng `name`; bỏ `README.md`, `rules/_template.md`, `AGENTS.md` và mục "Full Compiled Document" cuối `SKILL.md` trỏ tới nó; nội dung còn lại nguyên văn |
+| `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/react-best-practices` (v1.0.0) | `18e8440f8e9eebe072fe1617bf19af957e942a97` (2026-12-11) | MIT — theo frontmatter của skill | Đổi tên thư mục cho trùng `name`; bỏ `README.md`, `rules/_template.md`, `AGENTS.md` và mục "Full Compiled Document" cuối `SKILL.md` trỏ tới nó; nội dung còn lại nguyên văn |
+| `vercel-composition-patterns` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/composition-patterns` (v1.0.0) | `18e8440f8e9eebe072fe1617bf19af957e942a97` (2026-12-11) | MIT — theo frontmatter của skill | Đổi tên thư mục cho trùng `name`; bỏ `README.md`, `rules/_template.md`, `AGENTS.md` và mục "Full Compiled Document" cuối `SKILL.md` trỏ tới nó; nội dung còn lại nguyên văn |
 
 Phiên bản trong ngoặc là `metadata.version` ở frontmatter của từng `SKILL.md`.
 
